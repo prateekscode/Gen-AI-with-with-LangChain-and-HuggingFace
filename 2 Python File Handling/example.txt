@@ -1,0 +1,6 @@
+Hello world!
+All content overwritten
+The new content going to be appended
+First line
+Second line
+Third line
